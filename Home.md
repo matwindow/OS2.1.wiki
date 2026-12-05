@@ -14,4 +14,4 @@ or type this to enable the text version:
 dis text
 ```
 # Commands
-Go to [commands](commands.md.wiki)
+Go to [commands.](Commands)
